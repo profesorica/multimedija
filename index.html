@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <title>Moja digitalna stranica</title>
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- NAVIGACIJA -->
+    <nav class="nav">
+        <div class="nav-title">Moja digitalna stranica</div>
+        <div class="nav-links">
+            <a href="#o-meni">O meni</a>
+            <a href="#mreze">Mreže</a>
+            <a href="#preporuke">Preporuke</a>
+            <a href="#kontakt">Kontakt</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-main">
+            <h1>Marina – digitalni kutak</h1>
+            <p>Maturantica, ljubiteljica glazbe, serija i kave. U slobodno vrijeme učim programirati i radim svoje male web projekte.</p>
+
+            <div class="hero-tags">
+                <span class="tag"><i class="fa-solid fa-headphones"></i> glazba</span>
+                <span class="tag"><i class="fa-solid fa-code"></i> web dizajn</span>
+                <span class="tag"><i class="fa-solid fa-book"></i> gimnazija</span>
+            </div>
+
+            <div class="hero-buttons">
+                <a href="#preporuke" class="btn-primary">Pogledaj preporuke</a>
+                <a href="#kontakt" class="btn-ghost">Pošalji poruku</a>
+            </div>
+        </div>
+
+        <div class="hero-profile">
+            <div class="avatar-ring">
+                <div class="avatar-inner"></div>
+            </div>
+            <p>@marina.digital</p>
+            <p class="hero-hint">Ovakvu stranicu i ti možeš izraditi! 🌟</p>
+        </div>
+    </section>
+
+    <!-- O MENI -->
+    <section id="o-meni">
+        <h2>O meni</h2>
+        <p class="section-intro">Kratki opis tko sam i što radim.</p>
+
+        <div class="about-grid">
+            <div class="about-box">
+                <p>Bok! Ja sam Marina, učenica 3. razreda gimnazije. Volim dizajn, modernu tehnologiju i eksperimentiranje s HTML-om, CSS-om i JavaScriptom.</p>
+            </div>
+
+            <ul class="about-list">
+                <li><i class="fa-solid fa-check about-bullet"></i>Učim: HTML, CSS i osnove Pythona.</li>
+                <li><i class="fa-solid fa-check about-bullet"></i>Volim: glazbu, gaming i serije.</li>
+                <li><i class="fa-solid fa-check about-bullet"></i>Cilj: napraviti portfolio prije mature.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- MREŽE -->
+    <section id="mreze">
+        <h2>Moje mreže</h2>
+        <p class="section-intro">Brzi linkovi na moje profile i sadržaj.</p>
+
+        <ul class="link-list">
+
+            <li>
+                <a href="#" id="instagramLink">
+                    <div class="link-main">
+                        <div class="link-icon"><i class="fa-brands fa-instagram"></i></div>
+                        <div>
+                            <div class="link-label">Instagram</div>
+                            <div class="link-note">@marina.digital</div>
+                        </div>
+                    </div>
+                    <span class="link-note">fotke & storyji</span>
+                </a>
+                
+<p id="igCount">Klikovi na Instagram: 0</p>
+            </li>
+
+            <li>
+                <a href="#">
+                    <div class="link-main">
+                        <div class="link-icon"><i class="fa-brands fa-spotify"></i></div>
+                        <div>
+                            <div class="link-label">Spotify playlist</div>
+                            <div class="link-note">Focus & Chill</div>
+                        </div>
+                    </div>
+                    <span class="link-note">slušaj</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    <div class="link-main">
+                        <div class="link-icon"><i class="fa-brands fa-youtube"></i></div>
+                        <div>
+                            <div class="link-label">YouTube</div>
+                            <div class="link-note">front-end tutorijali</div>
+                        </div>
+                    </div>
+                    <span class="link-note">video</span>
+                </a>
+            </li>
+
+        </ul>
+    </section>
+
+    <!-- PREPORUKE -->
+    <section id="preporuke">
+        <h2>Moje preporuke</h2>
+        <p class="section-intro">Glazba, serije i aplikacije koje volim.</p>
+
+        <div class="cards">
+
+            <article class="card">
+                <div class="card-title"><i class="fa-solid fa-music"></i> Pjesma / playlist <span class="card-tag">glazba</span></div>
+                <p class="card-desc">Lo-fi hip hop za učenje i koncentraciju.</p>
+                <a href="#" class="card-link">YouTube</a>
+            </article>
+
+            <article class="card">
+                <div class="card-title"><i class="fa-solid fa-film"></i> Serija <span class="card-tag">TV</span></div>
+                <p class="card-desc">Stranger Things – misterij, akcija i 80-e.</p>
+                <a href="#" class="card-link">Netflix</a>
+            </article>
+
+            <article class="card">
+                <div class="card-title"><i class="fa-solid fa-gamepad"></i> Igra <span class="card-tag">gaming</span></div>
+                <p class="card-desc">Minecraft – kreativnost bez granica.</p>
+                <a href="#" class="card-link">Službena stranica</a>
+            </article>
+
+            <article class="card">
+                <div class="card-title"><i class="fa-solid fa-mobile-screen"></i> Aplikacija <span class="card-tag">produktivnost</span></div>
+                <p class="card-desc">Notion / Google Keep za planiranje.</p>
+                <a href="#" class="card-link">Link</a>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- KONTAKT -->
+    <section id="kontakt">
+        <h2>Kontakt</h2>
+        <p class="section-intro">Forma ne šalje poruke – služi za učenje.</p>
+
+        <div class="contact-wrapper">
+            <form>
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label>Ime i prezime</label>
+                        <input type="text" placeholder="Tvoje ime">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="ime.prezime@example.com">
+                    </div>
+
+                </div>
+
+
+
+
+<p id="copyMsg"></p>
+
+                <div class="form-group">
+                    <label>Poruka</label>
+                    <textarea placeholder="Napiši poruku..."></textarea>
+                </div>
+
+                <button class="btn-send"><i class="fa-solid fa-paper-plane"></i> Pošalji (demo)</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2025 Moja digitalna stranica – primjer projekta sa Font Awesome ikonama.
+    </footer>
+
+</div>
+
+<script src="instagram-counter.js"></script>
+<script src="mreze-active.js"></script>
+<script src="hero-hover.js"></script>
+
+</body>
+</html>
+
